@@ -2,7 +2,7 @@
 
 Installation(Linux/Termux)
 -----
-git clone https://github.com/stan2702/ouistiti.git
-cd ouistiti
-bash ouistiti
+<p>git clone https://github.com/stan2702/ouistiti.git
+<p>cd ouistiti
+<p>bash ouistiti
 -----
